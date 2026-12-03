@@ -1,0 +1,12 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* On narrow screens a wide table scrolls by itself instead of widening the page. */
+@media (max-width: 700px) {
+  #main_content table {
+    display: block;
+    overflow-x: auto;
+  }
+}
