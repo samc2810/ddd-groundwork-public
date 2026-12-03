@@ -1,0 +1,52 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+key.properties
+local.properties
+.claude/
+CLAUDE.md
+
+# Logs and temp
+*.log
+tmp/
+.tmp/
+
+# --- Flutter / Dart demo (demo/demo-flutter) ---
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/build/
+**/coverage/
+
+# Android (generated / machine-specific)
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/gradle-wrapper.jar
+
+# Linux desktop generated
+**/linux/flutter/ephemeral/
+
+# Generated test output
+**/test/**/failures/

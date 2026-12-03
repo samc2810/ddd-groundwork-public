@@ -1,0 +1,19 @@
+<!-- Renders ```mermaid code blocks. GitHub renders them natively; GitHub Pages does not. -->
+<script defer src="https://cdn.jsdelivr.net/npm/mermaid@12.4.1/dist/mermaid.min.js"
+        integrity="sha384-z0cuOi4jvuyyFKlaE/uufTDT1IuX+FasUgwIYWcQpTQbzihEruzZs4waB7YMxREO"
+        crossorigin="anonymous"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!window.mermaid) return; // the source stays readable if the script cannot load
+    document.querySelectorAll('code.language-mermaid, .language-mermaid code').forEach(function (code) {
+      var block = code.closest('div.language-mermaid') || code.closest('pre');
+      var diagram = document.createElement('pre');
+      diagram.className = 'mermaid';
+      diagram.style.background = 'none';
+      diagram.textContent = code.textContent;
+      block.replaceWith(diagram);
+    });
+    window.mermaid.initialize({ startOnLoad: false });
+    window.mermaid.run();
+  });
+</script>
